@@ -1,0 +1,13 @@
+{
+  "name": "pdf-editor-frontend",
+  "version": "1.0.0",
+  "description": "Advanced PDF Text Editor Frontend",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y serve -l 3000",
+    "dev": "npx -y serve -l 3000"
+  },
+  "keywords": ["pdf", "editor", "web"],
+  "author": "",
+  "license": "MIT"
+}
